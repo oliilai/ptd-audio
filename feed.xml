@@ -15,6 +15,17 @@
   <itunes:block>Yes</itunes:block>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>Issue 011 — The grid decides what the model sees</title>
+    <description>The Product &amp; Tech Daily for Thursday, December 3, 2026. The big idea: AI models read pictures as a grid of tiles, so resolution is a budget, and the best products spend it where the decision is made. In this episode: Cold open; Feedback on your answer; AI models read pictures as a grid of tiles; Your turn: price and protect a check-reading model; Round the table; Callback: verification as the bottleneck</description>
+    <itunes:summary>The Product &amp; Tech Daily for Thursday, December 3, 2026. The big idea: AI models read pictures as a grid of tiles, so resolution is a budget, and the best products spend it where the decision is made. In this episode: Cold open; Feedback on your answer; AI models read pictures as a grid of tiles; Your turn: price and protect a check-reading model; Round the table; Callback: verification as the bottleneck</itunes:summary>
+    <enclosure url="https://oliilai.github.io/ptd-audio/episodes/011.mp3" length="9451965" type="audio/mpeg"/>
+    <guid isPermaLink="false">ptd-011</guid>
+    <pubDate>Thu, 03 Dec 2026 08:40:00 -0500</pubDate>
+    <itunes:duration>1575</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Issue 010 — Rules an agent can’t talk its way around</title>
     <description>The Product &amp; Tech Daily for Wednesday, December 2, 2026. The big idea: an AI agent is only as safe as the rules it cannot talk its way around. In this episode: Editor&#x27;s note; AI agents need rules they cannot talk their way around; Design the permissions for a brokerage&#x27;s AI assistant; Round the table; Callback: key-person risk</description>
     <itunes:summary>The Product &amp; Tech Daily for Wednesday, December 2, 2026. The big idea: an AI agent is only as safe as the rules it cannot talk its way around. In this episode: Editor&#x27;s note; AI agents need rules they cannot talk their way around; Design the permissions for a brokerage&#x27;s AI assistant; Round the table; Callback: key-person risk</itunes:summary>

@@ -1,5 +1,14 @@
 [
  {
+  "key": "011",
+  "title": "Issue 011 \u2014 The grid decides what the model sees",
+  "description": "The Product & Tech Daily for Thursday, December 3, 2026. The big idea: AI models read pictures as a grid of tiles, so resolution is a budget, and the best products spend it where the decision is made. In this episode: Cold open; Feedback on your answer; AI models read pictures as a grid of tiles; Your turn: price and protect a check-reading model; Round the table; Callback: verification as the bottleneck",
+  "bytes": 9451965,
+  "seconds": 1575,
+  "pubDate": "Thu, 03 Dec 2026 08:40:00 -0500",
+  "ts": 1796305200.0
+ },
+ {
   "key": "010",
   "title": "Issue 010 \u2014 Rules an agent can\u2019t talk its way around",
   "description": "The Product & Tech Daily for Wednesday, December 2, 2026. The big idea: an AI agent is only as safe as the rules it cannot talk its way around. In this episode: Editor's note; AI agents need rules they cannot talk their way around; Design the permissions for a brokerage's AI assistant; Round the table; Callback: key-person risk",
