@@ -1,5 +1,14 @@
 [
  {
+  "key": "012",
+  "title": "Issue 012 \u2014 The agent moves down a tier",
+  "description": "The Product & Tech Daily for Friday, December 4, 2026. The big idea: moving a feature down a tier turns a feature fence into a usage fence, and a usage fence works only if customers can see it. In this episode: Editor's note; OpenAI is betting a $20 plan can sell the agent its $100 plan could not; Design the test before Dots reaches every Plus user; Round the table; Callback: demand-source disclosure",
+  "bytes": 9376365,
+  "seconds": 1562,
+  "pubDate": "Fri, 04 Dec 2026 08:38:46 -0500",
+  "ts": 1796391526.0
+ },
+ {
   "key": "011",
   "title": "Issue 011 \u2014 The grid decides what the model sees",
   "description": "The Product & Tech Daily for Thursday, December 3, 2026. The big idea: AI models read pictures as a grid of tiles, so resolution is a budget, and the best products spend it where the decision is made. In this episode: Cold open; Feedback on your answer; AI models read pictures as a grid of tiles; Your turn: price and protect a check-reading model; Round the table; Callback: verification as the bottleneck",
