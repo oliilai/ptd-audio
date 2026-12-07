@@ -1,5 +1,14 @@
 [
  {
+  "key": "013",
+  "title": "Issue 013 \u2014 OpenAI stops counting users",
+  "description": "The Product & Tech Daily for Monday, December 7, 2026. The big idea: OpenAI has made time-discounted revenue its north star in place of weekly users, and what a company counts decides the choices beneath it. In this episode: Editor's note; OpenAI stops counting users and starts counting dollars; Would doubling the ads pay for itself?; Round the table; Callback: concentration risk",
+  "bytes": 8937885,
+  "seconds": 1489,
+  "pubDate": "Mon, 07 Dec 2026 08:39:54 -0500",
+  "ts": 1796650794.0
+ },
+ {
   "key": "012",
   "title": "Issue 012 \u2014 The agent moves down a tier",
   "description": "The Product & Tech Daily for Friday, December 4, 2026. The big idea: moving a feature down a tier turns a feature fence into a usage fence, and a usage fence works only if customers can see it. In this episode: Editor's note; OpenAI is betting a $20 plan can sell the agent its $100 plan could not; Design the test before Dots reaches every Plus user; Round the table; Callback: demand-source disclosure",

@@ -15,6 +15,17 @@
   <itunes:block>Yes</itunes:block>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>Issue 013 — OpenAI stops counting users</title>
+    <description>The Product &amp; Tech Daily for Monday, December 7, 2026. The big idea: OpenAI has made time-discounted revenue its north star in place of weekly users, and what a company counts decides the choices beneath it. In this episode: Editor&#x27;s note; OpenAI stops counting users and starts counting dollars; Would doubling the ads pay for itself?; Round the table; Callback: concentration risk</description>
+    <itunes:summary>The Product &amp; Tech Daily for Monday, December 7, 2026. The big idea: OpenAI has made time-discounted revenue its north star in place of weekly users, and what a company counts decides the choices beneath it. In this episode: Editor&#x27;s note; OpenAI stops counting users and starts counting dollars; Would doubling the ads pay for itself?; Round the table; Callback: concentration risk</itunes:summary>
+    <enclosure url="https://oliilai.github.io/ptd-audio/episodes/013.mp3" length="8937885" type="audio/mpeg"/>
+    <guid isPermaLink="false">ptd-013</guid>
+    <pubDate>Mon, 07 Dec 2026 08:39:54 -0500</pubDate>
+    <itunes:duration>1489</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Issue 012 — The agent moves down a tier</title>
     <description>The Product &amp; Tech Daily for Friday, December 4, 2026. The big idea: moving a feature down a tier turns a feature fence into a usage fence, and a usage fence works only if customers can see it. In this episode: Editor&#x27;s note; OpenAI is betting a $20 plan can sell the agent its $100 plan could not; Design the test before Dots reaches every Plus user; Round the table; Callback: demand-source disclosure</description>
     <itunes:summary>The Product &amp; Tech Daily for Friday, December 4, 2026. The big idea: moving a feature down a tier turns a feature fence into a usage fence, and a usage fence works only if customers can see it. In this episode: Editor&#x27;s note; OpenAI is betting a $20 plan can sell the agent its $100 plan could not; Design the test before Dots reaches every Plus user; Round the table; Callback: demand-source disclosure</itunes:summary>
