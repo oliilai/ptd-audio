@@ -1,5 +1,14 @@
 [
  {
+  "key": "015",
+  "title": "Issue 015 \u2014 The system beats the model",
+  "description": "The Product & Tech Daily for Wednesday, December 9, 2026. The big idea: the quality of an AI feature depends less on the size of its model than on the system built around it. In this episode: Editor's note; A small model inside a good system can beat a big one; Design the support inbox's AI; Round the table; Callback: crypto-agility meets an immutable contract",
+  "bytes": 10092189,
+  "seconds": 1681,
+  "pubDate": "Wed, 09 Dec 2026 08:33:34 -0500",
+  "ts": 1796823214.0
+ },
+ {
   "key": "014",
   "title": "Issue 014 \u2014 Few pay for AI, fewer stay",
   "description": "The Product & Tech Daily for Tuesday, December 8, 2026. The big idea: only about one American consumer in 35 pays for AI, and most who do stop within a year, so retention, not price, decides the economics. In this episode: Editor's note; Most people who pay for AI stop within a year; Should the AI assistant raise its price?; Round the table; Callback: when a discount becomes a subsidy",
