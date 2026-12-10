@@ -15,6 +15,17 @@
   <itunes:block>Yes</itunes:block>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>Issue 016 — Context is an agent’s real budget</title>
+    <description>The Product &amp; Tech Daily for Thursday, December 10, 2026. The big idea: an AI agent&#x27;s scarcest resource is its context, not its intelligence, because it rereads everything at every step. In this episode: Editor&#x27;s note; Context, not intelligence, is an agent&#x27;s scarcest resource; Price the expense agent&#x27;s reading; Round the table; Callback: whose run rate is it?</description>
+    <itunes:summary>The Product &amp; Tech Daily for Thursday, December 10, 2026. The big idea: an AI agent&#x27;s scarcest resource is its context, not its intelligence, because it rereads everything at every step. In this episode: Editor&#x27;s note; Context, not intelligence, is an agent&#x27;s scarcest resource; Price the expense agent&#x27;s reading; Round the table; Callback: whose run rate is it?</itunes:summary>
+    <enclosure url="https://oliilai.github.io/ptd-audio/episodes/016.mp3" length="10172109" type="audio/mpeg"/>
+    <guid isPermaLink="false">ptd-016</guid>
+    <pubDate>Thu, 10 Dec 2026 08:35:00 -0500</pubDate>
+    <itunes:duration>1695</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Issue 015 — The system beats the model</title>
     <description>The Product &amp; Tech Daily for Wednesday, December 9, 2026. The big idea: the quality of an AI feature depends less on the size of its model than on the system built around it. In this episode: Editor&#x27;s note; A small model inside a good system can beat a big one; Design the support inbox&#x27;s AI; Round the table; Callback: crypto-agility meets an immutable contract</description>
     <itunes:summary>The Product &amp; Tech Daily for Wednesday, December 9, 2026. The big idea: the quality of an AI feature depends less on the size of its model than on the system built around it. In this episode: Editor&#x27;s note; A small model inside a good system can beat a big one; Design the support inbox&#x27;s AI; Round the table; Callback: crypto-agility meets an immutable contract</itunes:summary>

@@ -1,5 +1,14 @@
 [
  {
+  "key": "016",
+  "title": "Issue 016 \u2014 Context is an agent\u2019s real budget",
+  "description": "The Product & Tech Daily for Thursday, December 10, 2026. The big idea: an AI agent's scarcest resource is its context, not its intelligence, because it rereads everything at every step. In this episode: Editor's note; Context, not intelligence, is an agent's scarcest resource; Price the expense agent's reading; Round the table; Callback: whose run rate is it?",
+  "bytes": 10172109,
+  "seconds": 1695,
+  "pubDate": "Thu, 10 Dec 2026 08:35:00 -0500",
+  "ts": 1796909700.0
+ },
+ {
   "key": "015",
   "title": "Issue 015 \u2014 The system beats the model",
   "description": "The Product & Tech Daily for Wednesday, December 9, 2026. The big idea: the quality of an AI feature depends less on the size of its model than on the system built around it. In this episode: Editor's note; A small model inside a good system can beat a big one; Design the support inbox's AI; Round the table; Callback: crypto-agility meets an immutable contract",
