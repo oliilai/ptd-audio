@@ -15,6 +15,17 @@
   <itunes:block>Yes</itunes:block>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>Issue 017 — Hard-to-cancel subscriptions borrow from the future</title>
+    <description>The Product &amp; Tech Daily for Friday, December 11, 2026. The big idea: a subscription that is hard to leave borrows revenue from its own future, and regulators have started calling in the loan. In this episode: Editor&#x27;s note; A hard-to-cancel subscription borrows from its own future; Redesign the exit, then pick the metric; Round the table; Callback: the supplier as landlord</description>
+    <itunes:summary>The Product &amp; Tech Daily for Friday, December 11, 2026. The big idea: a subscription that is hard to leave borrows revenue from its own future, and regulators have started calling in the loan. In this episode: Editor&#x27;s note; A hard-to-cancel subscription borrows from its own future; Redesign the exit, then pick the metric; Round the table; Callback: the supplier as landlord</itunes:summary>
+    <enclosure url="https://oliilai.github.io/ptd-audio/episodes/017.mp3" length="8996637" type="audio/mpeg"/>
+    <guid isPermaLink="false">ptd-017</guid>
+    <pubDate>Fri, 11 Dec 2026 08:38:51 -0500</pubDate>
+    <itunes:duration>1499</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Issue 016 — Context is an agent’s real budget</title>
     <description>The Product &amp; Tech Daily for Thursday, December 10, 2026. The big idea: an AI agent&#x27;s scarcest resource is its context, not its intelligence, because it rereads everything at every step. In this episode: Editor&#x27;s note; Context, not intelligence, is an agent&#x27;s scarcest resource; Price the expense agent&#x27;s reading; Round the table; Callback: whose run rate is it?</description>
     <itunes:summary>The Product &amp; Tech Daily for Thursday, December 10, 2026. The big idea: an AI agent&#x27;s scarcest resource is its context, not its intelligence, because it rereads everything at every step. In this episode: Editor&#x27;s note; Context, not intelligence, is an agent&#x27;s scarcest resource; Price the expense agent&#x27;s reading; Round the table; Callback: whose run rate is it?</itunes:summary>
