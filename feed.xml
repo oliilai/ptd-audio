@@ -15,6 +15,17 @@
   <itunes:block>Yes</itunes:block>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>Issue 020 — Ship every change small first</title>
+    <description>The Product &amp; Tech Daily for Wednesday, December 16, 2026. The big idea: most big outages begin with a change the company made itself, so the safest teams control how far each change can spread before anyone checks it. In this episode: Editor&#x27;s note; Ship every change small first; Roll out the new payments engine; Round the table; Callback: Wikipedia pays the AI surcharge.</description>
+    <itunes:summary>The Product &amp; Tech Daily for Wednesday, December 16, 2026. The big idea: most big outages begin with a change the company made itself, so the safest teams control how far each change can spread before anyone checks it. In this episode: Editor&#x27;s note; Ship every change small first; Roll out the new payments engine; Round the table; Callback: Wikipedia pays the AI surcharge.</itunes:summary>
+    <enclosure url="https://oliilai.github.io/ptd-audio/episodes/020.mp3" length="9252381" type="audio/mpeg"/>
+    <guid isPermaLink="false">ptd-020</guid>
+    <pubDate>Wed, 16 Dec 2026 08:37:09 -0500</pubDate>
+    <itunes:duration>1542</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Issue 019 — Small experiments make confident mistakes</title>
     <description>The Product &amp; Tech Daily for Tuesday, December 15, 2026. The big idea: an experiment that is too small misses real improvements and makes the few wins it reports look far larger than they are. In this episode: Editor&#x27;s note; Small experiments make confident mistakes; Plan the test, then hold your nerve; Round the table; Callback: PayPal rents Apple&#x27;s checkout.</description>
     <itunes:summary>The Product &amp; Tech Daily for Tuesday, December 15, 2026. The big idea: an experiment that is too small misses real improvements and makes the few wins it reports look far larger than they are. In this episode: Editor&#x27;s note; Small experiments make confident mistakes; Plan the test, then hold your nerve; Round the table; Callback: PayPal rents Apple&#x27;s checkout.</itunes:summary>
