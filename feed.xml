@@ -15,6 +15,17 @@
   <itunes:block>Yes</itunes:block>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>Issue 021 — AI that answers in odds leaves you to draw the line</title>
+    <description>The Product &amp; Tech Daily for Thursday, December 17, 2026. The big idea: a new kind of AI model answers in odds instead of sentences, and the hard part of using one is deciding how sure is sure enough. In this episode: Cold open; The newest AI models decide instead of talk; Which refunds should the machine pay?; Round the table; Callback: When the yardstick becomes the target.</description>
+    <itunes:summary>The Product &amp; Tech Daily for Thursday, December 17, 2026. The big idea: a new kind of AI model answers in odds instead of sentences, and the hard part of using one is deciding how sure is sure enough. In this episode: Cold open; The newest AI models decide instead of talk; Which refunds should the machine pay?; Round the table; Callback: When the yardstick becomes the target.</itunes:summary>
+    <enclosure url="https://oliilai.github.io/ptd-audio/episodes/021.mp3" length="9661917" type="audio/mpeg"/>
+    <guid isPermaLink="false">ptd-021</guid>
+    <pubDate>Thu, 17 Dec 2026 08:38:20 -0500</pubDate>
+    <itunes:duration>1610</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Issue 020 — Ship every change small first</title>
     <description>The Product &amp; Tech Daily for Wednesday, December 16, 2026. The big idea: most big outages begin with a change the company made itself, so the safest teams control how far each change can spread before anyone checks it. In this episode: Editor&#x27;s note; Ship every change small first; Roll out the new payments engine; Round the table; Callback: Wikipedia pays the AI surcharge.</description>
     <itunes:summary>The Product &amp; Tech Daily for Wednesday, December 16, 2026. The big idea: most big outages begin with a change the company made itself, so the safest teams control how far each change can spread before anyone checks it. In this episode: Editor&#x27;s note; Ship every change small first; Roll out the new payments engine; Round the table; Callback: Wikipedia pays the AI surcharge.</itunes:summary>
