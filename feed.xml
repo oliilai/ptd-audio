@@ -15,6 +15,17 @@
   <itunes:block>Yes</itunes:block>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>Issue 025 — Merging models buys three specialists for the price of one</title>
+    <description>The Product &amp; Tech Daily for Wednesday, December 23, 2026. The big idea: companies can fold fine-tuned versions of one open-weight AI model into a single model without retraining, but only when the versions share a parent, and every merge must be tested as a new model. In this episode: Editor&#x27;s note; Merging models buys three specialists for the price of one; Merge two support models, or keep them apart; Round the table; Callback: Arc&#x27;s loyal users could not save it</description>
+    <itunes:summary>The Product &amp; Tech Daily for Wednesday, December 23, 2026. The big idea: companies can fold fine-tuned versions of one open-weight AI model into a single model without retraining, but only when the versions share a parent, and every merge must be tested as a new model. In this episode: Editor&#x27;s note; Merging models buys three specialists for the price of one; Merge two support models, or keep them apart; Round the table; Callback: Arc&#x27;s loyal users could not save it</itunes:summary>
+    <enclosure url="https://oliilai.github.io/ptd-audio/episodes/025.mp3" length="9912189" type="audio/mpeg"/>
+    <guid isPermaLink="false">ptd-025</guid>
+    <pubDate>Wed, 23 Dec 2026 08:35:00 -0500</pubDate>
+    <itunes:duration>1651</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Issue 024 — Google’s searches speed up as its search revenue slows</title>
     <description>The Product &amp; Tech Daily for Tuesday, December 22, 2026. The big idea: Google’s searches are speeding up while its search revenue slows, and only a metric tree shows where the money went. In this episode: Editor&#x27;s note; Google&#x27;s searches are speeding up while its search revenue slows; Find the money in a shopping app&#x27;s AI assistant; Round the table; Callback: Duolingo&#x27;s streakers start to leave</description>
     <itunes:summary>The Product &amp; Tech Daily for Tuesday, December 22, 2026. The big idea: Google’s searches are speeding up while its search revenue slows, and only a metric tree shows where the money went. In this episode: Editor&#x27;s note; Google&#x27;s searches are speeding up while its search revenue slows; Find the money in a shopping app&#x27;s AI assistant; Round the table; Callback: Duolingo&#x27;s streakers start to leave</itunes:summary>

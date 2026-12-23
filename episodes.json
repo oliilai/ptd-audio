@@ -1,5 +1,14 @@
 [
  {
+  "key": "025",
+  "title": "Issue 025 \u2014 Merging models buys three specialists for the price of one",
+  "description": "The Product & Tech Daily for Wednesday, December 23, 2026. The big idea: companies can fold fine-tuned versions of one open-weight AI model into a single model without retraining, but only when the versions share a parent, and every merge must be tested as a new model. In this episode: Editor's note; Merging models buys three specialists for the price of one; Merge two support models, or keep them apart; Round the table; Callback: Arc's loyal users could not save it",
+  "bytes": 9912189,
+  "seconds": 1651,
+  "pubDate": "Wed, 23 Dec 2026 08:35:00 -0500",
+  "ts": 1798032900.0
+ },
+ {
   "key": "024",
   "title": "Issue 024 \u2014 Google\u2019s searches speed up as its search revenue slows",
   "description": "The Product & Tech Daily for Tuesday, December 22, 2026. The big idea: Google\u2019s searches are speeding up while its search revenue slows, and only a metric tree shows where the money went. In this episode: Editor's note; Google's searches are speeding up while its search revenue slows; Find the money in a shopping app's AI assistant; Round the table; Callback: Duolingo's streakers start to leave",
