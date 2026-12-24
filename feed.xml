@@ -15,6 +15,17 @@
   <itunes:block>Yes</itunes:block>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>Issue 026 — AI finds flaws faster than anyone can fix them</title>
+    <description>The Product &amp; Tech Daily for Thursday, December 24, 2026. The big idea: AI has made finding software flaws cheap, but fixing them still takes people, and the deadline for doing so is getting shorter. In this episode: Editor&#x27;s note; AI finds software flaws faster than anyone can fix them; Triage a month of flaws you cannot all fix; Round the table; Callback: the AI labs build fences</description>
+    <itunes:summary>The Product &amp; Tech Daily for Thursday, December 24, 2026. The big idea: AI has made finding software flaws cheap, but fixing them still takes people, and the deadline for doing so is getting shorter. In this episode: Editor&#x27;s note; AI finds software flaws faster than anyone can fix them; Triage a month of flaws you cannot all fix; Round the table; Callback: the AI labs build fences</itunes:summary>
+    <enclosure url="https://oliilai.github.io/ptd-audio/episodes/026.mp3" length="9516621" type="audio/mpeg"/>
+    <guid isPermaLink="false">ptd-026</guid>
+    <pubDate>Thu, 24 Dec 2026 08:33:00 -0500</pubDate>
+    <itunes:duration>1586</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Issue 025 — Merging models buys three specialists for the price of one</title>
     <description>The Product &amp; Tech Daily for Wednesday, December 23, 2026. The big idea: companies can fold fine-tuned versions of one open-weight AI model into a single model without retraining, but only when the versions share a parent, and every merge must be tested as a new model. In this episode: Editor&#x27;s note; Merging models buys three specialists for the price of one; Merge two support models, or keep them apart; Round the table; Callback: Arc&#x27;s loyal users could not save it</description>
     <itunes:summary>The Product &amp; Tech Daily for Wednesday, December 23, 2026. The big idea: companies can fold fine-tuned versions of one open-weight AI model into a single model without retraining, but only when the versions share a parent, and every merge must be tested as a new model. In this episode: Editor&#x27;s note; Merging models buys three specialists for the price of one; Merge two support models, or keep them apart; Round the table; Callback: Arc&#x27;s loyal users could not save it</itunes:summary>

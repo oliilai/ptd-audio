@@ -1,5 +1,14 @@
 [
  {
+  "key": "026",
+  "title": "Issue 026 \u2014 AI finds flaws faster than anyone can fix them",
+  "description": "The Product & Tech Daily for Thursday, December 24, 2026. The big idea: AI has made finding software flaws cheap, but fixing them still takes people, and the deadline for doing so is getting shorter. In this episode: Editor's note; AI finds software flaws faster than anyone can fix them; Triage a month of flaws you cannot all fix; Round the table; Callback: the AI labs build fences",
+  "bytes": 9516621,
+  "seconds": 1586,
+  "pubDate": "Thu, 24 Dec 2026 08:33:00 -0500",
+  "ts": 1798119180.0
+ },
+ {
   "key": "025",
   "title": "Issue 025 \u2014 Merging models buys three specialists for the price of one",
   "description": "The Product & Tech Daily for Wednesday, December 23, 2026. The big idea: companies can fold fine-tuned versions of one open-weight AI model into a single model without retraining, but only when the versions share a parent, and every merge must be tested as a new model. In this episode: Editor's note; Merging models buys three specialists for the price of one; Merge two support models, or keep them apart; Round the table; Callback: Arc's loyal users could not save it",
