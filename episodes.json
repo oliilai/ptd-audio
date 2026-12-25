@@ -1,5 +1,14 @@
 [
  {
+  "key": "027",
+  "title": "Issue 027 \u2014 Video will never get its Spotify",
+  "description": "The Product & Tech Daily for Friday, December 25, 2026. The big idea: music fit into one app because every service sells the same songs, while television never will, because each streamer's shows are what it sells, which is why Netflix stays out of other companies' home screens. In this episode: Cold open; Video will never get its Spotify, and Netflix shows why; Should a mid-sized streamer join the aggregators?; Round the table; Callback: who checks the monitor",
+  "bytes": 8775165,
+  "seconds": 1462,
+  "pubDate": "Fri, 25 Dec 2026 08:42:00 -0500",
+  "ts": 1798206120.0
+ },
+ {
   "key": "026",
   "title": "Issue 026 \u2014 AI finds flaws faster than anyone can fix them",
   "description": "The Product & Tech Daily for Thursday, December 24, 2026. The big idea: AI has made finding software flaws cheap, but fixing them still takes people, and the deadline for doing so is getting shorter. In this episode: Editor's note; AI finds software flaws faster than anyone can fix them; Triage a month of flaws you cannot all fix; Round the table; Callback: the AI labs build fences",
